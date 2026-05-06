@@ -1,1 +1,1 @@
-Lista de 10 exercicios de arrays com o metodo ".map()" e desestruturação
+## 1° Lista de 10 exercicios de arrays com o metodo ".map()" e desestruturação
